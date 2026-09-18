@@ -6,7 +6,7 @@ import { StarRating } from "@/components/ui/star-rating";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
-import { Check, Award, Heart, ShoppingBag } from "lucide-react";
+import { Check, Heart, Home, ShoppingBag } from "lucide-react";
 
 export const metadata = { title: "About Us" };
 
@@ -21,46 +21,51 @@ export default function AboutPage() {
 
       <Container className="pb-16">
         <div className="grid items-center gap-10 py-12 md:grid-cols-2 lg:gap-16">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-xl border border-border shadow-sm">
+          <div className="relative aspect-[4/3] overflow-hidden border border-border">
             <Image src="/banners/about.jpg" alt={`About ${company.name}`} fill className="object-cover" sizes="50vw" />
           </div>
-          <PageSection title="Our Story">
+          <PageSection title="Our Approach">
             <p>
-              AAM Partners LLC was founded with a simple mission: make online shopping easier for
-              families by bringing together quality products across every category in one trusted
-              marketplace. From electronics and home essentials to toys, beauty, and pet supplies —
-              we curate products that deliver real value.
+              DNA E-COMM LLC is a contemporary lifestyle retailer for people who want everyday things to
+              feel a little more considered. We focus on products that are useful, well-designed, and
+              comfortable to live with — from the kitchen table to the weekend bag.
             </p>
             <p className="mt-4">
-              Based in Virginia Beach, Virginia, we work with reliable suppliers to offer competitive
-              prices without compromising on quality. Every product in our catalog is selected with
-              care, and our team is dedicated to making your shopping experience smooth from browsing
-              to checkout.
+              The assortment is built around modern living: home, dining, travel, workspace, and the
+              small essentials that make a day easier. We don’t chase novelty. We look for quality you
+              can feel in ordinary hours.
+            </p>
+            <p className="mt-4">
+              We ship from {company.address.city}, {company.address.state}. Questions are welcome at{" "}
+              <a href={`mailto:${company.email}`} className="text-accent underline-offset-4 hover:underline">
+                {company.email}
+              </a>
+              .
             </p>
           </PageSection>
         </div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { icon: ShoppingBag, title: "Wide Selection", desc: "12+ categories covering everything your home and family needs." },
-            { icon: Award, title: "Trusted Quality", desc: "Every product is carefully vetted for quality, value, and reliability." },
-            { icon: Heart, title: "Customer First", desc: "30-day returns, responsive support, and a satisfaction guarantee." },
-            { icon: Check, title: "Easy Shopping", desc: "One marketplace, one checkout — no jumping between multiple stores." },
+            { icon: Home, title: "Everyday Living", desc: "Pieces meant for real rooms, not showrooms." },
+            { icon: ShoppingBag, title: "Thoughtful Edit", desc: "A curated mix of home, travel, and daily utility." },
+            { icon: Heart, title: "Comfort First", desc: "Design that feels welcoming, practical, and lasting." },
+            { icon: Check, title: "Straightforward Care", desc: "Clear shipping, 30-day returns, and email support." },
           ].map(({ icon: Icon, title, desc }) => (
-            <div key={title} className="rounded-xl border border-border bg-card p-6 text-center shadow-sm">
-              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
-                <Icon className="h-5 w-5 text-primary" />
+            <div key={title} className="border border-border bg-card p-6">
+              <div className="mb-4 flex h-10 w-10 items-center justify-center bg-muted">
+                <Icon className="h-5 w-5 text-accent" />
               </div>
-              <h3 className="font-semibold">{title}</h3>
+              <h3 className="font-medium">{title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{desc}</p>
             </div>
           ))}
         </div>
 
-        <PageSection title="What Our Customers Say" className="mt-16">
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-            {testimonials.map((t) => (
-              <div key={t.id} className="rounded-xl border border-border bg-card p-6 shadow-sm">
+        <PageSection title="What Customers Say" className="mt-16">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {testimonials.slice(0, 8).map((t) => (
+              <div key={t.id} className="border border-border bg-card p-6">
                 <StarRating rating={t.rating} showCount={false} size="md" />
                 <p className="mt-4 text-sm leading-relaxed text-muted-foreground">&ldquo;{t.text}&rdquo;</p>
                 <p className="mt-4 text-sm font-medium">{t.name}</p>
@@ -71,8 +76,8 @@ export default function AboutPage() {
         </PageSection>
 
         <div className="mt-12 text-center">
-          <Button asChild size="lg">
-            <Link href="/shop">Shop Our Collection</Link>
+          <Button asChild size="lg" className="rounded-none">
+            <Link href="/shop">Shop the Collection</Link>
           </Button>
         </div>
       </Container>

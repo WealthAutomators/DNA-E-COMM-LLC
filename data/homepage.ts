@@ -1,20 +1,16 @@
-import {
-  Feature,
-  HeroSlide,
-  PromoBanner,
-} from "@/types";
+import { Feature, HeroSlide, PromoBanner } from "@/types";
 
 export const heroSlides: HeroSlide[] = [
   {
     id: "1",
     image: "/hero/hero-1.jpg",
-    headline: "Everything Your Home Needs, All in One Place.",
+    headline: "Live well, every ordinary day.",
     description:
-      "Shop electronics, home essentials, toys, beauty products, kitchen accessories and more at prices you'll love.",
-    ctaText: "Shop Collection",
+      "A considered edit of home, kitchen, travel, and everyday pieces — designed for comfort, usefulness, and a quieter kind of style.",
+    ctaText: "Shop the Collection",
     ctaLink: "/shop",
-    secondaryCtaText: "Today's Deals",
-    secondaryCtaLink: "/shop?sale=true",
+    secondaryCtaText: "Explore Home",
+    secondaryCtaLink: "/categories/home",
   },
 ];
 
@@ -22,122 +18,211 @@ export const features: Feature[] = [
   {
     id: "1",
     icon: "truck",
-    title: "Fast Shipping",
-    description: "Free shipping on orders over $75. Delivered in 3–5 business days.",
+    title: "Complimentary Shipping",
+    description: "Free standard shipping on orders over $75.",
   },
   {
     id: "2",
-    icon: "shield",
-    title: "Secure Checkout",
-    description: "Your payment information is protected with industry-standard encryption.",
+    icon: "rotate",
+    title: "Thirty-Day Returns",
+    description: "Send it back unused within 30 days if it isn’t right.",
   },
   {
     id: "3",
-    icon: "rotate",
-    title: "Easy Returns",
-    description: "Hassle-free 30-day returns on most items. We make it simple.",
-  },
-  {
-    id: "4",
-    icon: "headphones",
-    title: "Customer Support",
-    description: "Our friendly team is available Mon–Fri to help with orders and questions.",
-  },
-  {
-    id: "5",
-    icon: "star",
-    title: "Trusted Quality",
-    description: "Every product is carefully selected for quality, value, and reliability.",
+    icon: "shield",
+    title: "Secure Checkout",
+    description: "Encrypted payment for a straightforward, demo-ready checkout.",
   },
 ];
 
-export const dealsEndTime = new Date(Date.now() + 1000 * 60 * 60 * 18).toISOString();
+export const dealsEndTime = "2026-12-31T18:00:00.000Z";
 
 export const homepageDealsSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
-  "air-fryer",
-  "dog-bed",
-  "bath-towel-set",
-  "sunglasses-classic",
+  "highland-linen-duvet",
+  "morning-stovetop-kettle",
+  "hotel-cotton-bath-towels",
+  "merino-crew-sweater",
+  "porch-bluetooth-speaker",
+  "insulated-travel-tumbler",
 ] as const;
 
 export const homepageBestsellerSlugs = [
-  "wireless-earbuds",
-  "bluetooth-speaker",
-  "bath-towel-set",
-  "yoga-mat",
-  "kids-learning-tablet",
-  "coffee-grinder",
-  "dog-bed",
-  "electric-kettle",
+  "hotel-cotton-bath-towels",
+  "homestead-ceramic-mug",
+  "slim-leather-bifold",
+  "studio-yoga-mat",
+  "overnight-canvas-weekender",
+  "river-stone-dinner-plates",
+  "hearth-knit-throw",
+  "beeswax-scented-candle",
 ] as const;
 
 export const homepageFeaturedSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
-  "bath-towel-set",
-  "kids-learning-tablet",
-  "standing-desk-lamp",
-  "air-fryer",
-  "yoga-mat",
-  "dog-bed",
-  "coffee-grinder",
-  "bluetooth-speaker",
+  "highland-linen-duvet",
+  "hearth-knit-throw",
+  "ceramic-table-lamp",
+  "stoneware-floor-vase",
+  "porchlight-bud-vases",
+  "seagrass-storage-basket",
+  "cedar-lane-side-table",
+  "round-wall-mirror",
 ] as const;
 
 export const homepageNewArrivalSlugs = [
-  "stem-robot-kit",
-  "vitamin-c-serum-set",
-  "baby-monitor",
-  "foam-roller",
+  "rolling-carry-suitcase",
+  "quiet-e-reader",
+  "arc-floor-lamp",
+  "afternoon-tea-set",
+  "field-wristwatch",
+  "utility-overshirt",
 ] as const;
+
+export const editorialShowcaseSlugs = [
+  "river-stone-dinner-plates",
+  "grove-cutting-board",
+  "homestead-ceramic-mug",
+  "morning-stovetop-kettle",
+] as const;
+
+export const homeLivingSlugs = [
+  "highland-linen-duvet",
+  "hearth-knit-throw",
+  "ceramic-table-lamp",
+] as const;
+
+export const secondaryCollectionSlugs = [
+  "overnight-canvas-weekender",
+  "commuter-daypack",
+  "travel-document-sleeve",
+  "leather-luggage-tag",
+] as const;
+
+export const lifestyleTiles = [
+  {
+    title: "Home",
+    description: "Rooms that feel lived in, not staged.",
+    href: "/categories/home",
+    image: "/banners/lifestyle-home.jpg",
+    span: "large",
+  },
+  {
+    title: "Kitchen & Dining",
+    description: "Tableware for weeknights and weekends.",
+    href: "/categories/kitchen-dining",
+    image: "/banners/lifestyle-kitchen.jpg",
+    span: "large",
+  },
+  {
+    title: "Outdoor & Patio",
+    description: "Slow hours outside.",
+    href: "/categories/outdoor-patio",
+    image: "/categories/outdoor-patio.jpg",
+    span: "small",
+  },
+  {
+    title: "Travel",
+    description: "Packed with intention.",
+    href: "/categories/travel",
+    image: "/categories/travel.jpg",
+    span: "small",
+  },
+  {
+    title: "Workspace",
+    description: "A calmer desk.",
+    href: "/categories/workspace",
+    image: "/categories/workspace.jpg",
+    span: "small",
+  },
+  {
+    title: "Gifts",
+    description: "Easy to give.",
+    href: "/categories/gifts",
+    image: "/categories/gifts.jpg",
+    span: "small",
+  },
+];
 
 export const promotionalBanner: PromoBanner = {
   id: "1",
-  title: "Upgrade Your Everyday Living",
+  title: "The seasonal edit is here.",
   description:
-    "Discover premium products for every room in your home, from smart electronics to comfortable essentials, all in one place.",
-  buttonText: "Shop Deals",
+    "A smaller selection of pieces for cooler evenings, slower mornings, and rooms that ask for a little more warmth.",
+  buttonText: "Shop the Edit",
   buttonLink: "/shop?sale=true",
-  image: "/banners/featured.jpg",
+  image: "/banners/promo.jpg",
 };
 
 export const aboutSection = {
-  title: "Shopping Made Easy.",
+  title: "Designed for how life actually happens.",
   description:
-    "AAM Partners LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace. We focus on affordability, reliability, and a smooth shopping experience from browsing to checkout.",
+    "DNA E-COMM LLC curates useful, attractive products for contemporary living — the kind of pieces you reach for without thinking twice. Comfort, quality, and everyday utility matter more than novelty.",
   checklist: [
-    "Wide selection across 12+ categories",
-    "Competitive prices on everyday essentials",
-    "Fast, reliable shipping nationwide",
-    "Dedicated customer support team",
+    "Thoughtful products for home and daily life",
+    "A mix of comfort, design, and practicality",
+    "Straightforward shopping from browse to checkout",
+    "Customer care that answers by email",
   ],
-  buttonText: "Learn More About Us",
+  buttonText: "Our Approach",
   buttonLink: "/about",
   image: "/banners/about.jpg",
 };
 
 export const featuredCollection = {
-  title: "Featured Products",
-  description:
-    "Hand-picked favorites across electronics, home, beauty, and more — everything you need in one marketplace.",
+  title: "Featured Collection",
+  description: "The house edit — bedding, lighting, and objects that settle a room.",
   bannerImage: "/banners/featured.jpg",
-  categorySlug: "electronics",
+  categorySlug: "home",
+};
+
+export const editorialShowcase = {
+  eyebrow: "At the table",
+  title: "Kitchen, without the clutter.",
+  description:
+    "Stoneware, wood, and quiet tools for meals that don’t need an occasion. Pieces that earn their place on the counter.",
+  image: "/banners/editorial-kitchen.jpg",
+  ctaText: "Shop Kitchen & Dining",
+  ctaLink: "/categories/kitchen-dining",
+};
+
+export const homeLivingFeature = {
+  eyebrow: "Home & Everyday Living",
+  title: "Rooms with a slower pulse.",
+  description:
+    "White bedding, a knit throw, a lamp that actually gets used. The home collection is built around comfort you can live in.",
+  image: "/banners/home-living.jpg",
+  ctaText: "Shop Home",
+  ctaLink: "/categories/home",
+};
+
+export const seasonalFeature = {
+  eyebrow: "Seasonal",
+  title: "Evenings that linger outside.",
+  description:
+    "A picnic blanket, a watering can, a speaker for the porch. Outdoor pieces for the hours between work and dinner.",
+  image: "/banners/seasonal.jpg",
+  ctaText: "Shop Outdoor & Patio",
+  ctaLink: "/categories/outdoor-patio",
+};
+
+export const secondaryCollection = {
+  title: "Packed for the weekend.",
+  description: "Weekenders, daypacks, and small travel pieces with a little more intention.",
+  ctaText: "Shop Travel",
+  ctaLink: "/categories/travel",
 };
 
 export const bestSellerTabs = [
   { label: "All", slug: "all" },
-  { label: "Electronics", slug: "electronics" },
-  { label: "Home & Kitchen", slug: "home-kitchen" },
-  { label: "Beauty", slug: "beauty" },
-  { label: "Sports", slug: "sports-outdoors" },
+  { label: "Home", slug: "home" },
+  { label: "Kitchen", slug: "kitchen-dining" },
+  { label: "Travel", slug: "travel" },
+  { label: "Apparel", slug: "apparel" },
 ];
 
 export const newsletter = {
-  title: "Get Exclusive Deals Before Everyone Else",
-  description: "Subscribe for discounts, new arrivals, and weekly offers.",
-  placeholder: "Enter your email address",
+  title: "Notes from the house.",
+  description: "New arrivals, seasonal edits, and a few useful things — sent occasionally.",
+  placeholder: "Email address",
   buttonText: "Subscribe",
 };
 

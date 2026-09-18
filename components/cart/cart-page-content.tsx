@@ -15,9 +15,17 @@ import { QuantitySelector } from "@/components/ui/quantity-selector";
 import { FREE_SHIPPING_THRESHOLD } from "@/lib/constants";
 
 export function CartPageContent() {
-  const { items, removeFromCart, updateQuantity, subtotal, shipping, tax, total } = useCart();
+  const { items, removeFromCart, updateQuantity, subtotal, shipping, tax, total, isHydrated } = useCart();
   const [coupon, setCoupon] = useState("");
   const [couponApplied, setCouponApplied] = useState(false);
+
+  if (!isHydrated) {
+    return (
+      <Container className="py-16 text-center">
+        <p className="text-sm text-muted-foreground">Loading...</p>
+      </Container>
+    );
+  }
 
   const applyCoupon = () => {
     if (coupon.toLowerCase() === "save10") {

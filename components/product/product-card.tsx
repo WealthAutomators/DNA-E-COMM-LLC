@@ -42,14 +42,12 @@ export const ProductCard = memo(function ProductCard({ product, className }: Pro
         className={cn("group relative flex flex-col", className)}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
-        initial={{ opacity: 0, y: 12 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.4 }}
+        initial={false}
         whileHover={{ y: -4 }}
+        transition={{ duration: 0.3 }}
       >
-        <div className="relative aspect-[4/5] overflow-hidden rounded-xl border border-border bg-muted shadow-sm transition-shadow duration-300 group-hover:shadow-lg">
-          <Link href={`/product/${product.slug}`} className="block h-full w-full">
+        <div className="relative aspect-[4/5] overflow-hidden border border-border bg-muted">
+          <Link href={`/product/${product.slug}`} className="absolute inset-0 block">
             <Image
               src={product.images[0]}
               alt={product.name}
@@ -131,7 +129,7 @@ export const ProductCard = memo(function ProductCard({ product, className }: Pro
 
         <div className="mt-4 flex flex-1 flex-col gap-1.5">
           <Link href={`/product/${product.slug}`}>
-            <h3 className="text-sm font-medium leading-snug text-foreground transition-colors hover:text-primary line-clamp-2">
+            <h3 className="text-sm font-medium leading-snug text-foreground transition-colors hover:text-accent line-clamp-2">
               {product.name}
             </h3>
           </Link>

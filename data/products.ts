@@ -2,455 +2,1969 @@ import { Product } from "@/types";
 
 export const products: Product[] = [
   {
-    id: "p1",
-    slug: "wireless-earbuds",
-    name: "Wireless Earbuds Pro",
-    category: "Electronics",
-    categorySlug: "electronics",
-    images: ["/products/wireless-earbuds-1.jpg", "/products/wireless-earbuds-2.jpg"],
-    description: "Premium true wireless earbuds with active noise cancellation, 32-hour battery life, and crystal-clear call quality.",
-    features: ["Active noise cancellation", "32-hour total battery", "IPX5 water resistance", "Touch controls"],
-    specifications: { Connectivity: "Bluetooth 5.3", "Battery Life": "8 hrs + 24 hrs case", Weight: "5g each", Color: "Matte Black" },
-    price: 79.99,
-    salePrice: 59.99,
-    rating: 4.8,
-    reviews: 428,
-    stock: 120,
-    badge: "Sale",
-    featured: true,
-    bestseller: true,
-    sku: "AAM-EL-001",
+    "id": "p01",
+    "slug": "highland-linen-duvet",
+    "name": "Highland White Bedding Set",
+    "category": "Home",
+    "categorySlug": "home",
+    "images": [
+      "/products/highland-linen-duvet-1.jpg"
+    ],
+    "description": "Crisp white bedding with a hotel-smooth hand. Made for quiet bedrooms and unhurried mornings.",
+    "features": [
+      "Crisp white cotton",
+      "Duvet cover with shams",
+      "Breathable year-round weight",
+      "Machine washable"
+    ],
+    "specifications": {
+      "Set": "Duvet cover + shams",
+      "Material": "Cotton",
+      "Color": "White",
+      "Care": "Machine wash cold"
+    },
+    "price": 168,
+    "salePrice": 148,
+    "rating": 4.8,
+    "reviews": 214,
+    "stock": 28,
+    "badge": "Sale",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-HM-001"
   },
   {
-    id: "p2",
-    slug: "bluetooth-speaker",
-    name: "Portable Bluetooth Speaker",
-    category: "Electronics",
-    categorySlug: "electronics",
-    images: ["/products/bluetooth-speaker-1.jpg", "/products/bluetooth-speaker-2.jpg"],
-    description: "Compact waterproof speaker with 360° sound, 12-hour playtime, and deep bass for indoor and outdoor use.",
-    features: ["360° surround sound", "IPX7 waterproof", "12-hour battery", "Built-in microphone"],
-    specifications: { Connectivity: "Bluetooth 5.0", Output: "20W", Weight: "540g", Color: "Graphite" },
-    price: 49.99,
-    rating: 4.7,
-    reviews: 312,
-    stock: 85,
-    featured: true,
-    bestseller: true,
-    sku: "AAM-EL-002",
+    "id": "p02",
+    "slug": "hearth-knit-throw",
+    "name": "Hearth Knit Throw",
+    "category": "Home",
+    "categorySlug": "home",
+    "images": [
+      "/products/hearth-knit-throw-1.jpg"
+    ],
+    "description": "A substantial knit throw for the end of a sofa or the foot of the bed — warm, textured, and easy to live with.",
+    "features": [
+      "Heavy knit texture",
+      "Generous throw size",
+      "Soft hand feel",
+      "Folds neatly for storage"
+    ],
+    "specifications": {
+      "Size": "50 × 60 in",
+      "Material": "Acrylic knit",
+      "Color": "Warm oatmeal",
+      "Care": "Gentle cycle"
+    },
+    "price": 64,
+    "rating": 4.7,
+    "reviews": 186,
+    "stock": 42,
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-HM-002"
   },
   {
-    id: "p3",
-    slug: "smart-power-strip",
-    name: "Smart Power Strip",
-    category: "Electronics",
-    categorySlug: "electronics",
-    images: ["/products/smart-power-strip-1.jpg", "/products/smart-power-strip-2.jpg"],
-    description: "Wi-Fi enabled power strip with 4 outlets and 3 USB ports. Control devices remotely via app or voice assistant.",
-    features: ["App & voice control", "4 AC outlets + 3 USB", "Surge protection", "Energy monitoring"],
-    specifications: { Outlets: "4 AC + 3 USB", Rating: "1875W max", Connectivity: "Wi-Fi 2.4GHz", Color: "White" },
-    price: 34.99,
-    rating: 4.5,
-    reviews: 156,
-    stock: 60,
-    sku: "AAM-EL-003",
+    "id": "p03",
+    "slug": "porchlight-bud-vases",
+    "name": "Porchlight Bud Vases",
+    "category": "Home",
+    "categorySlug": "home",
+    "images": [
+      "/products/porchlight-bud-vases-1.jpg"
+    ],
+    "description": "A grouping of clear glass bottles for a single stem or a small cutting. Quiet on a windowsill, mantel, or table.",
+    "features": [
+      "Clear glass bottles",
+      "Mixed bottle shapes",
+      "Sized for single stems",
+      "Easy to group or gift"
+    ],
+    "specifications": {
+      "Set": "Four bottles",
+      "Material": "Glass",
+      "Color": "Clear",
+      "Care": "Hand wash"
+    },
+    "price": 36,
+    "rating": 4.6,
+    "reviews": 97,
+    "stock": 64,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-HM-003"
   },
   {
-    id: "p4",
-    slug: "electric-kettle",
-    name: "Electric Glass Kettle",
-    category: "Home & Kitchen",
-    categorySlug: "home-kitchen",
-    images: ["/products/electric-kettle-1.jpg", "/products/electric-kettle-2.jpg"],
-    description: "1.7L borosilicate glass kettle with LED illumination, auto shut-off, and boil-dry protection for safe daily use.",
-    features: ["1.7L capacity", "LED boil indicator", "Auto shut-off", "360° swivel base"],
-    specifications: { Capacity: "1.7L", Power: "1500W", Material: "Borosilicate Glass", Color: "Clear/Black" },
-    price: 44.99,
-    salePrice: 36.99,
-    rating: 4.7,
-    reviews: 267,
-    stock: 70,
-    badge: "Sale",
-    featured: true,
-    bestseller: true,
-    sku: "AAM-HK-001",
+    "id": "p04",
+    "slug": "mill-creek-woven-rug",
+    "name": "Heritage Patterned Rug",
+    "category": "Home",
+    "categorySlug": "home",
+    "images": [
+      "/products/mill-creek-woven-rug-1.jpg"
+    ],
+    "description": "A patterned rug with a traditional border and a warm rust field. Heritage pattern for a contemporary room.",
+    "features": [
+      "Traditional patterned field",
+      "Bordered design",
+      "Indoor use",
+      "Warm rust and sage palette"
+    ],
+    "specifications": {
+      "Size": "5 × 7 ft",
+      "Material": "Woven fiber",
+      "Color": "Rust / sage",
+      "Style": "Heritage pattern"
+    },
+    "price": 189,
+    "salePrice": 169,
+    "rating": 4.7,
+    "reviews": 142,
+    "stock": 18,
+    "badge": "Sale",
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-HM-004"
   },
   {
-    id: "p5",
-    slug: "air-fryer",
-    name: "Digital Air Fryer 5.8Qt",
-    category: "Home & Kitchen",
-    categorySlug: "home-kitchen",
-    images: ["/products/air-fryer-1.jpg", "/products/air-fryer-2.jpg"],
-    description: "Large-capacity air fryer with 8 preset cooking functions, digital touchscreen, and dishwasher-safe basket.",
-    features: ["5.8Qt capacity", "8 cooking presets", "Digital touchscreen", "Dishwasher-safe basket"],
-    specifications: { Capacity: "5.8 Qt", Power: "1700W", Presets: "8 modes", Color: "Stainless/Black" },
-    price: 89.99,
-    salePrice: 74.99,
-    rating: 4.8,
-    reviews: 534,
-    stock: 45,
-    badge: "Sale",
-    featured: true,
-    bestseller: true,
-    sku: "AAM-HK-002",
+    "id": "p05",
+    "slug": "cedar-lane-side-table",
+    "name": "Cedar Lane Side Table",
+    "category": "Home",
+    "categorySlug": "home",
+    "images": [
+      "/products/cedar-lane-side-table-1.jpg"
+    ],
+    "description": "A compact wooden side table for a lamp, a book, or an evening glass. Simple joinery, honest grain.",
+    "features": [
+      "Solid wood construction",
+      "Compact footprint",
+      "Protective finish",
+      "Living room or bedside"
+    ],
+    "specifications": {
+      "Material": "Wood",
+      "Height": "22 in",
+      "Finish": "Natural",
+      "Use": "Indoor"
+    },
+    "price": 129,
+    "rating": 4.8,
+    "reviews": 88,
+    "stock": 16,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-HM-005"
   },
   {
-    id: "p6",
-    slug: "coffee-grinder",
-    name: "Burr Coffee Grinder",
-    category: "Home & Kitchen",
-    categorySlug: "home-kitchen",
-    images: ["/products/coffee-grinder-1.jpg", "/products/coffee-grinder-2.jpg"],
-    description: "Conical burr grinder with 18 grind settings for espresso to French press. Consistent grind size every time.",
-    features: ["18 grind settings", "Conical burr design", "One-touch operation", "Removable hopper"],
-    specifications: { Settings: "18 levels", Capacity: "8 oz beans", Power: "110W", Color: "Black" },
-    price: 54.99,
-    rating: 4.6,
-    reviews: 189,
-    stock: 55,
-    featured: true,
-    sku: "AAM-HK-003",
+    "id": "p06",
+    "slug": "river-stone-dinner-plates",
+    "name": "River Stone Dinner Plates",
+    "category": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "images": [
+      "/products/river-stone-dinner-plates-1.jpg",
+      "/products/river-stone-dinner-plates-2.jpg"
+    ],
+    "description": "Stoneware dinner plates with a quiet, hand-finished look. Stackable pieces for everyday meals and weekend hosting.",
+    "features": [
+      "Stoneware dinner plates",
+      "Matte, food-safe glaze",
+      "Microwave and dishwasher safe",
+      "Sold as a set of 4"
+    ],
+    "specifications": {
+      "Pieces": "Set of 4",
+      "Material": "Stoneware",
+      "Color": "Warm stone",
+      "Care": "Dishwasher safe"
+    },
+    "price": 58,
+    "rating": 4.8,
+    "reviews": 231,
+    "stock": 40,
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-KD-001"
   },
   {
-    id: "p7",
-    slug: "bath-towel-set",
-    name: "Luxury Bath Towel Set",
-    category: "Bathroom",
-    categorySlug: "bathroom",
-    images: ["/products/bath-towel-set-1.jpg", "/products/bath-towel-set-2.jpg"],
-    description: "Six-piece premium cotton towel set including 2 bath towels, 2 hand towels, and 2 washcloths in soft neutral tones.",
-    features: ["600 GSM cotton", "6-piece set", "Quick-drying weave", "Machine washable"],
-    specifications: { Material: "100% Cotton", Weight: "600 GSM", Pieces: "6", Color: "Charcoal Grey" },
-    price: 59.99,
-    salePrice: 47.99,
-    rating: 4.7,
-    reviews: 298,
-    stock: 90,
-    badge: "Sale",
-    featured: true,
-    bestseller: true,
-    sku: "AAM-BA-001",
+    "id": "p07",
+    "slug": "grove-cutting-board",
+    "name": "Grove Serving Board",
+    "category": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "images": [
+      "/products/grove-cutting-board-1.jpg",
+      "/products/grove-cutting-board-2.jpg"
+    ],
+    "description": "A wooden serving board for cheese, bread, or weeknight prep. Smooth grain with a generous work surface.",
+    "features": [
+      "Hardwood serving surface",
+      "Juice groove edge",
+      "Food-safe oil finish",
+      "Kitchen or table use"
+    ],
+    "specifications": {
+      "Material": "Hardwood",
+      "Size": "16 × 10 in",
+      "Finish": "Food-safe oil",
+      "Care": "Hand wash"
+    },
+    "price": 42,
+    "rating": 4.7,
+    "reviews": 164,
+    "stock": 36,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-KD-002"
   },
   {
-    id: "p8",
-    slug: "shower-caddy-organizer",
-    name: "Shower Caddy Organizer",
-    category: "Bathroom",
-    categorySlug: "bathroom",
-    images: ["/products/shower-caddy-organizer-1.jpg", "/products/shower-caddy-organizer-2.jpg"],
-    description: "Rust-proof stainless steel shower caddy with adjustable shelves and hooks for bottles, razors, and sponges.",
-    features: ["Rust-proof stainless steel", "Adjustable shelves", "Tool-free installation", "Drainage holes"],
-    specifications: { Material: "Stainless Steel", Shelves: "2 tiers", Finish: "Chrome", Color: "Silver" },
-    price: 29.99,
-    rating: 4.5,
-    reviews: 143,
-    stock: 110,
-    sku: "AAM-BA-002",
+    "id": "p08",
+    "slug": "morning-stovetop-kettle",
+    "name": "Morning Stovetop Kettle",
+    "category": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "images": [
+      "/products/morning-stovetop-kettle-1.jpg"
+    ],
+    "description": "A classic stovetop kettle for tea and pour-over mornings. Hammered copper finish, a stay-cool handle, and a whistle when the water is ready.",
+    "features": [
+      "Stovetop kettle",
+      "Audible whistle",
+      "Stay-cool handle",
+      "Works on gas and electric"
+    ],
+    "specifications": {
+      "Capacity": "1.7 L",
+      "Material": "Copper-tone metal",
+      "Use": "Stovetop",
+      "Color": "Hammered copper"
+    },
+    "price": 48,
+    "salePrice": 39,
+    "rating": 4.6,
+    "reviews": 198,
+    "stock": 44,
+    "badge": "Sale",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-KD-003"
   },
   {
-    id: "p9",
-    slug: "kids-learning-tablet",
-    name: "Kids Learning Tablet",
-    category: "Educational Toys",
-    categorySlug: "educational-toys",
-    images: ["/products/kids-learning-tablet-1.jpg", "/products/kids-learning-tablet-2.jpg"],
-    description: "Durable educational tablet preloaded with 100+ learning games covering math, reading, and science for ages 3–8.",
-    features: ["100+ educational apps", "Kid-proof case included", "Parental controls", "8-hour battery"],
-    specifications: { Screen: "7 inch HD", Storage: "32GB", "Age Range": "3–8 years", Color: "Blue" },
-    price: 69.99,
-    rating: 4.8,
-    reviews: 376,
-    stock: 65,
-    featured: true,
-    bestseller: true,
-    sku: "AAM-ET-001",
+    "id": "p09",
+    "slug": "homestead-ceramic-mug",
+    "name": "Homestead Ceramic Mug",
+    "category": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "images": [
+      "/products/homestead-ceramic-mug-1.jpg",
+      "/products/homestead-ceramic-mug-2.jpg"
+    ],
+    "description": "A generously sized ceramic mug with a comfortable handle. Made for coffee, tea, and lingering at the table.",
+    "features": [
+      "Ceramic mug",
+      "Comfortable handle",
+      "Everyday capacity",
+      "Dishwasher safe"
+    ],
+    "specifications": {
+      "Capacity": "12 oz",
+      "Material": "Ceramic",
+      "Color": "Ivory",
+      "Care": "Dishwasher safe"
+    },
+    "price": 18,
+    "rating": 4.8,
+    "reviews": 276,
+    "stock": 90,
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-KD-004"
   },
   {
-    id: "p10",
-    slug: "stem-robot-kit",
-    name: "STEM Robot Building Kit",
-    category: "Educational Toys",
-    categorySlug: "educational-toys",
-    images: ["/products/stem-robot-kit-1.jpg", "/products/stem-robot-kit-2.jpg"],
-    description: "Build-and-code robot kit with 300+ pieces. Teaches engineering, programming basics, and problem-solving skills.",
-    features: ["300+ building pieces", "App-based coding", "Step-by-step guide", "Rechargeable battery"],
-    specifications: { Pieces: "300+", "Age Range": "8–14 years", Connectivity: "Bluetooth", Color: "Multi" },
-    price: 54.99,
-    rating: 4.6,
-    reviews: 124,
-    stock: 40,
-    newArrival: true,
-    sku: "AAM-ET-002",
+    "id": "p10",
+    "slug": "cellar-wine-glass",
+    "name": "Cellar Wine Glass",
+    "category": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "images": [
+      "/products/cellar-wine-glass-1.jpg"
+    ],
+    "description": "A clear-stemmed wine glass with a balanced bowl. Simple enough for weeknights, refined enough for guests.",
+    "features": [
+      "Clear stemmed glass",
+      "Balanced bowl",
+      "Dishwasher safe",
+      "Sold individually"
+    ],
+    "specifications": {
+      "Material": "Glass",
+      "Capacity": "15 oz",
+      "Care": "Dishwasher safe",
+      "Color": "Clear"
+    },
+    "price": 16,
+    "rating": 4.5,
+    "reviews": 121,
+    "stock": 80,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-KD-005"
   },
   {
-    id: "p11",
-    slug: "dog-bed",
-    name: "Orthopedic Dog Bed",
-    category: "Pet Supplies",
-    categorySlug: "pet-supplies",
-    images: ["/products/dog-bed-1.jpg", "/products/dog-bed-2.jpg"],
-    description: "Memory foam dog bed with removable washable cover and non-slip base. Supports joints for dogs of all sizes.",
-    features: ["Memory foam core", "Removable washable cover", "Non-slip bottom", "Water-resistant liner"],
-    specifications: { Size: "Large (36×28 in)", Material: "Memory Foam", Cover: "Plush Polyester", Color: "Grey" },
-    price: 64.99,
-    salePrice: 52.99,
-    rating: 4.9,
-    reviews: 445,
-    stock: 50,
-    badge: "Sale",
-    featured: true,
-    bestseller: true,
-    sku: "AAM-PT-001",
+    "id": "p11",
+    "slug": "gathering-serving-bowl",
+    "name": "Gathering Serving Bowl",
+    "category": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "images": [
+      "/products/gathering-serving-bowl-1.jpg"
+    ],
+    "description": "A generous serving bowl for salads, bread, or family-style sides. Quiet glaze, substantial weight.",
+    "features": [
+      "Large serving bowl",
+      "Stoneware body",
+      "Everyday entertaining",
+      "Dishwasher safe"
+    ],
+    "specifications": {
+      "Material": "Stoneware",
+      "Diameter": "11 in",
+      "Color": "Warm white",
+      "Care": "Dishwasher safe"
+    },
+    "price": 36,
+    "rating": 4.7,
+    "reviews": 109,
+    "stock": 32,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-KD-006"
   },
   {
-    id: "p12",
-    slug: "pet-food-storage",
-    name: "Airtight Pet Food Container",
-    category: "Pet Supplies",
-    categorySlug: "pet-supplies",
-    images: ["/products/pet-food-storage-1.jpg", "/products/pet-food-storage-2.jpg"],
-    description: "BPA-free airtight container keeps dry pet food fresh for weeks. Includes measuring scoop and stackable design.",
-    features: ["Airtight seal", "BPA-free plastic", "Included measuring scoop", "Stackable design"],
-    specifications: { Capacity: "25 lbs", Material: "BPA-Free Plastic", Dimensions: "16×10×20 in", Color: "Clear/Blue" },
-    price: 32.99,
-    rating: 4.5,
-    reviews: 98,
-    stock: 75,
-    sku: "AAM-PT-002",
+    "id": "p12",
+    "slug": "burr-coffee-mill",
+    "name": "Burr Coffee Mill",
+    "category": "Kitchen & Dining",
+    "categorySlug": "kitchen-dining",
+    "images": [
+      "/products/burr-coffee-mill-1.jpg"
+    ],
+    "description": "A compact burr mill for consistent grounds from espresso to French press. A daily ritual piece for the counter.",
+    "features": [
+      "Conical burr grinding",
+      "Multiple grind settings",
+      "Removable hopper",
+      "Countertop footprint"
+    ],
+    "specifications": {
+      "Settings": "18 grind levels",
+      "Capacity": "8 oz beans",
+      "Power": "Electric",
+      "Color": "Matte black"
+    },
+    "price": 72,
+    "rating": 4.6,
+    "reviews": 154,
+    "stock": 24,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-KD-007"
   },
   {
-    id: "p13",
-    slug: "vitamin-c-serum-set",
-    name: "Vitamin C Skincare Set",
-    category: "Beauty",
-    categorySlug: "beauty",
-    images: ["/products/vitamin-c-serum-set-1.jpg", "/products/vitamin-c-serum-set-2.jpg"],
-    description: "Three-piece brightening set with vitamin C serum, hydrating moisturizer, and gentle daily cleanser.",
-    features: ["Vitamin C brightening serum", "Hydrating moisturizer", "Gentle daily cleanser", "Dermatologist tested"],
-    specifications: { "Set Includes": "3 products", "Skin Type": "All types", Volume: "Serum 1oz + Cream 1.7oz", "Cruelty Free": "Yes" },
-    price: 42.99,
-    rating: 4.6,
-    reviews: 213,
-    stock: 80,
-    newArrival: true,
-    sku: "AAM-BT-001",
+    "id": "p13",
+    "slug": "afternoon-picnic-blanket",
+    "name": "Round Outdoor Picnic Blanket",
+    "category": "Outdoor & Patio",
+    "categorySlug": "outdoor-patio",
+    "images": [
+      "/products/afternoon-picnic-blanket-1.jpg"
+    ],
+    "description": "A round outdoor blanket with a bold black-and-white pattern and a fringed edge. Made for sand, lawn, and porch afternoons.",
+    "features": [
+      "Round picnic silhouette",
+      "Fringed edge",
+      "Bold graphic pattern",
+      "Outdoor and beach use"
+    ],
+    "specifications": {
+      "Size": "Round, 60 in",
+      "Material": "Woven textile",
+      "Color": "Black / ivory",
+      "Use": "Outdoor"
+    },
+    "price": 44,
+    "rating": 4.7,
+    "reviews": 133,
+    "stock": 38,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-OD-001"
   },
   {
-    id: "p14",
-    slug: "hair-care-bundle",
-    name: "Hydrating Hair Care Bundle",
-    category: "Beauty",
-    categorySlug: "beauty",
-    images: ["/products/hair-care-bundle-1.jpg", "/products/hair-care-bundle-2.jpg"],
-    description: "Sulfate-free shampoo, conditioner, and leave-in treatment for dry, damaged hair. Salon-quality results at home.",
-    features: ["Sulfate-free formula", "Shampoo + conditioner + treatment", "For dry/damaged hair", "Paraben-free"],
-    specifications: { "Set Includes": "3 products", Volume: "12oz each", "Hair Type": "Dry/Damaged", "Cruelty Free": "Yes" },
-    price: 36.99,
-    rating: 4.4,
-    reviews: 167,
-    stock: 95,
-    sku: "AAM-BT-002",
+    "id": "p14",
+    "slug": "shade-garden-hammock",
+    "name": "Shade Garden Hammock",
+    "category": "Outdoor & Patio",
+    "categorySlug": "outdoor-patio",
+    "images": [
+      "/products/shade-garden-hammock-1.jpg",
+      "/products/shade-garden-hammock-2.jpg"
+    ],
+    "description": "A hammock for quiet hours on the patio or under a tree. Lightweight, packable, and easy to hang.",
+    "features": [
+      "Portable hammock",
+      "Included hanging straps",
+      "Breathable fabric",
+      "Packs into a stuff sack"
+    ],
+    "specifications": {
+      "Material": "Woven nylon",
+      "Capacity": "250 lb",
+      "Includes": "Straps + sack",
+      "Use": "Outdoor"
+    },
+    "price": 54,
+    "rating": 4.6,
+    "reviews": 97,
+    "stock": 22,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-OD-002"
   },
   {
-    id: "p15",
-    slug: "yoga-mat",
-    name: "Premium Non-Slip Yoga Mat",
-    category: "Sports & Outdoors",
-    categorySlug: "sports-outdoors",
-    images: ["/products/yoga-mat-1.jpg", "/products/yoga-mat-2.jpg"],
-    description: "Extra-thick 6mm yoga mat with alignment lines, superior grip, and carrying strap. Ideal for yoga, pilates, and stretching.",
-    features: ["6mm extra cushioning", "Alignment guide lines", "Non-slip texture", "Includes carrying strap"],
-    specifications: { Thickness: "6mm", Dimensions: "72×24 in", Material: "TPE", Color: "Purple" },
-    price: 34.99,
-    rating: 4.7,
-    reviews: 389,
-    stock: 100,
-    featured: true,
-    bestseller: true,
-    sku: "AAM-SP-001",
+    "id": "p15",
+    "slug": "copper-watering-can",
+    "name": "Copper Watering Can",
+    "category": "Outdoor & Patio",
+    "categorySlug": "outdoor-patio",
+    "images": [
+      "/products/copper-watering-can-1.jpg"
+    ],
+    "description": "A watering can with a long spout for indoor plants and patio pots. Balanced pour, handsome enough to leave out.",
+    "features": [
+      "Long-spout pour",
+      "Indoor and patio use",
+      "Comfortable handle",
+      "Decorative when not in use"
+    ],
+    "specifications": {
+      "Capacity": "1.5 L",
+      "Material": "Metal",
+      "Finish": "Copper tone",
+      "Use": "Plants"
+    },
+    "price": 34,
+    "rating": 4.5,
+    "reviews": 76,
+    "stock": 30,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-OD-003"
   },
   {
-    id: "p16",
-    slug: "resistance-bands-set",
-    name: "Resistance Bands Set",
-    category: "Sports & Outdoors",
-    categorySlug: "sports-outdoors",
-    images: ["/products/resistance-bands-set-1.jpg", "/products/resistance-bands-set-2.jpg"],
-    description: "Five-level resistance band set with handles, ankle straps, door anchor, and carry bag for full-body workouts anywhere.",
-    features: ["5 resistance levels", "Handles + ankle straps", "Door anchor included", "Portable carry bag"],
-    specifications: { Levels: "Light to Heavy", Material: "Natural Latex", "Set Includes": "5 bands + accessories", Color: "Multi" },
-    price: 24.99,
-    rating: 4.5,
-    reviews: 234,
-    stock: 130,
-    sku: "AAM-SP-002",
+    "id": "p16",
+    "slug": "songbird-patio-feeder",
+    "name": "Songbird Patio Feeder",
+    "category": "Outdoor & Patio",
+    "categorySlug": "outdoor-patio",
+    "images": [
+      "/products/songbird-patio-feeder-1.jpg"
+    ],
+    "description": "A simple bird feeder for a patio, garden, or kitchen window view. Fill, hang, and enjoy the morning traffic.",
+    "features": [
+      "Hanging feeder",
+      "Easy-fill opening",
+      "Weather-ready finish",
+      "Suitable for mixed seed"
+    ],
+    "specifications": {
+      "Material": "Wood / metal",
+      "Mount": "Hanging",
+      "Use": "Outdoor",
+      "Color": "Natural"
+    },
+    "price": 28,
+    "rating": 4.6,
+    "reviews": 84,
+    "stock": 26,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-OD-004"
   },
   {
-    id: "p17",
-    slug: "standing-desk-lamp",
-    name: "LED Standing Desk Lamp",
-    category: "Office Supplies",
-    categorySlug: "office-supplies",
-    images: ["/products/standing-desk-lamp-1.jpg", "/products/standing-desk-lamp-2.jpg"],
-    description: "Adjustable LED desk lamp with 5 brightness levels, 3 color temperatures, USB charging port, and touch controls.",
-    features: ["5 brightness levels", "3 color temperatures", "USB charging port", "Flexible gooseneck arm"],
-    specifications: { Power: "10W LED", "Color Temp": "3000K–6500K", "USB Port": "5V/1A", Color: "White/Silver" },
-    price: 39.99,
-    rating: 4.6,
-    reviews: 178,
-    stock: 85,
-    featured: true,
-    sku: "AAM-OF-001",
+    "id": "p17",
+    "slug": "patio-garden-tool-set",
+    "name": "Patio Garden Tool Set",
+    "category": "Outdoor & Patio",
+    "categorySlug": "outdoor-patio",
+    "images": [
+      "/products/patio-garden-tool-set-1.jpg"
+    ],
+    "description": "A compact set of garden tools for pots, beds, and weekend planting. Practical pieces that earn their keep.",
+    "features": [
+      "Multi-piece hand tool set",
+      "Comfort grips",
+      "For pots and beds",
+      "Stores together"
+    ],
+    "specifications": {
+      "Pieces": "3-piece set",
+      "Material": "Steel + wood",
+      "Use": "Gardening",
+      "Care": "Wipe dry"
+    },
+    "price": 29,
+    "salePrice": 24,
+    "rating": 4.5,
+    "reviews": 112,
+    "stock": 48,
+    "badge": "Sale",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-OD-005"
   },
   {
-    id: "p18",
-    slug: "ergonomic-mouse-pad",
-    name: "Ergonomic Mouse Pad with Wrist Rest",
-    category: "Office Supplies",
-    categorySlug: "office-supplies",
-    images: ["/products/ergonomic-mouse-pad-1.jpg", "/products/ergonomic-mouse-pad-2.jpg"],
-    description: "Memory foam wrist rest mouse pad with non-slip base and smooth tracking surface for comfortable all-day use.",
-    features: ["Memory foam wrist rest", "Non-slip rubber base", "Smooth tracking surface", "Stain-resistant cover"],
-    specifications: { Dimensions: "9×8 in", Material: "Memory Foam + Lycra", Base: "Natural Rubber", Color: "Black" },
-    price: 19.99,
-    rating: 4.4,
-    reviews: 112,
-    stock: 150,
-    sku: "AAM-OF-002",
+    "id": "p18",
+    "slug": "overnight-canvas-weekender",
+    "name": "Overnight Canvas Weekender",
+    "category": "Travel",
+    "categorySlug": "travel",
+    "images": [
+      "/products/overnight-canvas-weekender-1.jpg",
+      "/products/overnight-canvas-weekender-2.jpg"
+    ],
+    "description": "A canvas weekender with enough structure for a Friday-to-Sunday trip. Soft sides, sturdy handles, easy to stow.",
+    "features": [
+      "Canvas weekender",
+      "Dual carry handles",
+      "Interior slip pocket",
+      "Fits a weekend wardrobe"
+    ],
+    "specifications": {
+      "Material": "Canvas",
+      "Size": "Weekender",
+      "Color": "Khaki",
+      "Carry": "Handles + shoulder"
+    },
+    "price": 89,
+    "rating": 4.8,
+    "reviews": 167,
+    "stock": 28,
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-TR-001"
   },
   {
-    id: "p19",
-    slug: "leather-wallet",
-    name: "Slim Leather Wallet",
-    category: "Fashion Accessories",
-    categorySlug: "fashion-accessories",
-    images: ["/products/leather-wallet-1.jpg", "/products/leather-wallet-2.jpg"],
-    description: "Handcrafted genuine leather bifold wallet with RFID blocking, 8 card slots, and slim profile that fits any pocket.",
-    features: ["Genuine leather", "RFID blocking", "8 card slots + bill compartment", "Slim profile design"],
-    specifications: { Material: "Genuine Leather", Slots: "8 card + 1 bill", RFID: "Yes", Color: "Brown" },
-    price: 29.99,
-    rating: 4.5,
-    reviews: 156,
-    stock: 120,
-    sku: "AAM-FA-001",
+    "id": "p19",
+    "slug": "commuter-daypack",
+    "name": "Commuter Daypack",
+    "category": "Travel",
+    "categorySlug": "travel",
+    "images": [
+      "/products/commuter-daypack-1.jpg",
+      "/products/commuter-daypack-2.jpg"
+    ],
+    "description": "A clean daypack for work, errands, and short trips. Laptop sleeve, quiet exterior, comfortable straps.",
+    "features": [
+      "Padded laptop sleeve",
+      "Everyday carry size",
+      "Adjustable straps",
+      "Streamlined exterior"
+    ],
+    "specifications": {
+      "Material": "Nylon",
+      "Laptop": "Up to 15 in",
+      "Color": "Charcoal",
+      "Style": "Daypack"
+    },
+    "price": 74,
+    "rating": 4.7,
+    "reviews": 149,
+    "stock": 34,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-TR-002"
   },
   {
-    id: "p20",
-    slug: "sunglasses-classic",
-    name: "Classic Polarized Sunglasses",
-    category: "Fashion Accessories",
-    categorySlug: "fashion-accessories",
-    images: ["/products/sunglasses-classic-1.jpg", "/products/sunglasses-classic-2.jpg"],
-    description: "Timeless aviator-style sunglasses with polarized lenses, UV400 protection, and lightweight metal frame.",
-    features: ["Polarized lenses", "UV400 protection", "Lightweight metal frame", "Includes hard case"],
-    specifications: { Lens: "Polarized", Protection: "UV400", Frame: "Metal", Color: "Gold/Green" },
-    price: 24.99,
-    salePrice: 19.99,
-    rating: 4.3,
-    reviews: 89,
-    stock: 200,
-    badge: "Sale",
-    sku: "AAM-FA-002",
+    "id": "p20",
+    "slug": "travel-document-sleeve",
+    "name": "Travel Document Sleeve",
+    "category": "Travel",
+    "categorySlug": "travel",
+    "images": [
+      "/products/travel-document-sleeve-1.jpg"
+    ],
+    "description": "A slim leather sleeve for passport, tickets, and cards. Keeps the essentials together at the gate.",
+    "features": [
+      "Leather document sleeve",
+      "Passport-sized",
+      "Card slots",
+      "Fits in a jacket or bag"
+    ],
+    "specifications": {
+      "Material": "Leather",
+      "Fits": "Passport + cards",
+      "Color": "Cognac",
+      "Style": "Slim"
+    },
+    "price": 38,
+    "rating": 4.6,
+    "reviews": 91,
+    "stock": 50,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-TR-003"
   },
   {
-    id: "p21",
-    slug: "baby-monitor",
-    name: "HD Video Baby Monitor",
-    category: "Baby Products",
-    categorySlug: "baby-products",
-    images: ["/products/baby-monitor-1.jpg", "/products/baby-monitor-2.jpg"],
-    description: "1080p HD baby monitor with night vision, two-way audio, temperature sensor, and 1000ft range for peace of mind.",
-    features: ["1080p HD video", "Night vision", "Two-way audio", "Temperature sensor"],
-    specifications: { Resolution: "1080p HD", Range: "1000 ft", Display: "5 inch", Color: "White" },
-    price: 89.99,
-    rating: 4.7,
-    reviews: 267,
-    stock: 35,
-    newArrival: true,
-    sku: "AAM-BB-001",
+    "id": "p21",
+    "slug": "leather-luggage-tag",
+    "name": "Leather Luggage Tag",
+    "category": "Travel",
+    "categorySlug": "travel",
+    "images": [
+      "/products/leather-luggage-tag-1.jpg"
+    ],
+    "description": "A leather luggage tag with a clear ID window. Small, useful, and easy to spot on a carousel.",
+    "features": [
+      "Leather luggage tag",
+      "ID window",
+      "Secure strap",
+      "Fits most handles"
+    ],
+    "specifications": {
+      "Material": "Leather",
+      "Color": "Tan",
+      "Includes": "ID insert",
+      "Use": "Luggage"
+    },
+    "price": 16,
+    "rating": 4.5,
+    "reviews": 64,
+    "stock": 70,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-TR-004"
   },
   {
-    id: "p22",
-    slug: "soft-plush-blanket",
-    name: "Soft Plush Baby Blanket",
-    category: "Baby Products",
-    categorySlug: "baby-products",
-    images: ["/products/soft-plush-blanket-1.jpg", "/products/soft-plush-blanket-2.jpg"],
-    description: "Ultra-soft microfleece baby blanket that's gentle on sensitive skin. Machine washable and hypoallergenic.",
-    features: ["Ultra-soft microfleece", "Hypoallergenic", "Machine washable", "Generous 40×30 in size"],
-    specifications: { Material: "Microfleece", Size: "40×30 in", Care: "Machine wash cold", Color: "Soft Pink" },
-    price: 22.99,
-    rating: 4.8,
-    reviews: 198,
-    stock: 110,
-    sku: "AAM-BB-002",
+    "id": "p22",
+    "slug": "rolling-carry-suitcase",
+    "name": "Heritage Travel Suitcase",
+    "category": "Travel",
+    "categorySlug": "travel",
+    "images": [
+      "/products/rolling-carry-suitcase-1.jpg",
+      "/products/rolling-carry-suitcase-2.jpg"
+    ],
+    "description": "A structured vintage-inspired suitcase for weekends and longer trips. Distinctive silhouette with a secure latch.",
+    "features": [
+      "Hard-sided suitcase",
+      "Latch closure",
+      "Interior straps",
+      "Carry handle"
+    ],
+    "specifications": {
+      "Material": "Structured case",
+      "Size": "Carry-on inspired",
+      "Color": "Warm brown",
+      "Style": "Vintage"
+    },
+    "price": 159,
+    "salePrice": 139,
+    "rating": 4.6,
+    "reviews": 73,
+    "stock": 12,
+    "badge": "Sale",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-TR-005"
   },
   {
-    id: "p23",
-    slug: "building-blocks-set",
-    name: "Creative Building Blocks Set",
-    category: "Toys & Games",
-    categorySlug: "toys-games",
-    images: ["/products/building-blocks-set-1.jpg", "/products/building-blocks-set-2.jpg"],
-    description: "150-piece colorful building blocks set that encourages creativity, fine motor skills, and imaginative play for ages 3+.",
-    features: ["150 colorful pieces", "Multiple shapes & sizes", "Storage bucket included", "Non-toxic materials"],
-    specifications: { Pieces: "150", "Age Range": "3+ years", Material: "ABS Plastic", Color: "Multi" },
-    price: 29.99,
-    rating: 4.6,
-    reviews: 145,
-    stock: 80,
-    sku: "AAM-TG-001",
+    "id": "p23",
+    "slug": "linen-hardcover-journal",
+    "name": "Linen Hardcover Journal",
+    "category": "Workspace",
+    "categorySlug": "workspace",
+    "images": [
+      "/products/linen-hardcover-journal-1.jpg",
+      "/products/linen-hardcover-journal-2.jpg"
+    ],
+    "description": "A hardcover journal with a linen wrap and lined pages. For lists, notes, and the kind of writing that stays on a desk.",
+    "features": [
+      "Hardcover linen wrap",
+      "Lined pages",
+      "Ribbon marker",
+      "Lies reasonably flat"
+    ],
+    "specifications": {
+      "Pages": "192 lined",
+      "Size": "A5",
+      "Cover": "Linen hardcover",
+      "Color": "Warm gray"
+    },
+    "price": 24,
+    "rating": 4.8,
+    "reviews": 188,
+    "stock": 60,
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-WS-001"
   },
   {
-    id: "p24",
-    slug: "board-game-family",
-    name: "Family Board Game Night Set",
-    category: "Toys & Games",
-    categorySlug: "toys-games",
-    images: ["/products/board-game-family-1.jpg", "/products/board-game-family-2.jpg"],
-    description: "Classic family board game bundle with three bestselling games perfect for game nights with kids and adults.",
-    features: ["3 classic games included", "Ages 6+ friendly", "2–6 players", "Hours of family fun"],
-    specifications: { Games: "3 included", "Age Range": "6+ years", Players: "2–6", Color: "Multi" },
-    price: 39.99,
-    rating: 4.5,
-    reviews: 87,
-    stock: 55,
-    sku: "AAM-TG-002",
+    "id": "p24",
+    "slug": "brass-fountain-pen",
+    "name": "Brass Fountain Pen",
+    "category": "Workspace",
+    "categorySlug": "workspace",
+    "images": [
+      "/products/brass-fountain-pen-1.jpg"
+    ],
+    "description": "A fountain pen with a comfortable weight and a reliable nib. Meant for daily notes, not a display case.",
+    "features": [
+      "Fountain pen",
+      "Smooth steel nib",
+      "Refillable converter",
+      "Balanced barrel"
+    ],
+    "specifications": {
+      "Nib": "Medium steel",
+      "Finish": "Brass tone",
+      "Includes": "Converter + cartridge",
+      "Use": "Writing"
+    },
+    "price": 42,
+    "rating": 4.7,
+    "reviews": 102,
+    "stock": 28,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-WS-002"
   },
   {
-    id: "p25",
-    slug: "foam-roller",
-    name: "High-Density Foam Roller",
-    category: "Health & Wellness",
-    categorySlug: "health-wellness",
-    images: ["/products/foam-roller-1.jpg", "/products/foam-roller-2.jpg"],
-    description: "Firm foam roller for deep tissue massage, muscle recovery, and flexibility training. Includes exercise guide.",
-    features: ["High-density EVA foam", "Deep tissue massage", "Exercise guide included", "Durable construction"],
-    specifications: { Length: "18 in", Diameter: "6 in", Material: "EVA Foam", Color: "Black" },
-    price: 22.99,
-    rating: 4.6,
-    reviews: 203,
-    stock: 95,
-    newArrival: true,
-    sku: "AAM-HW-001",
+    "id": "p25",
+    "slug": "oak-laptop-stand",
+    "name": "Oak Laptop Stand",
+    "category": "Workspace",
+    "categorySlug": "workspace",
+    "images": [
+      "/products/oak-laptop-stand-1.jpg"
+    ],
+    "description": "A raised laptop stand that improves posture and frees desk space. Stable, quiet, and easy to move.",
+    "features": [
+      "Elevated laptop platform",
+      "Ventilated design",
+      "Stable base",
+      "Fits most notebooks"
+    ],
+    "specifications": {
+      "Material": "Wood / aluminum",
+      "Fits": "Up to 16 in",
+      "Color": "Natural / silver",
+      "Use": "Desk"
+    },
+    "price": 49,
+    "rating": 4.6,
+    "reviews": 134,
+    "stock": 22,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-WS-003"
   },
   {
-    id: "p26",
-    slug: "essential-oil-diffuser",
-    name: "Ultrasonic Essential Oil Diffuser",
-    category: "Health & Wellness",
-    categorySlug: "health-wellness",
-    images: ["/products/essential-oil-diffuser-1.jpg", "/products/essential-oil-diffuser-2.jpg"],
-    description: "300ml ultrasonic diffuser with 7 LED color options, auto shut-off, and whisper-quiet operation for aromatherapy.",
-    features: ["300ml capacity", "7 LED color modes", "Auto shut-off", "Whisper-quiet operation"],
-    specifications: { Capacity: "300ml", Runtime: "Up to 10 hrs", Material: "BPA-Free PP", Color: "Wood Grain" },
-    price: 27.99,
-    rating: 4.5,
-    reviews: 176,
-    stock: 70,
-    sku: "AAM-HW-002",
+    "id": "p26",
+    "slug": "weekly-desk-planner",
+    "name": "Weekly Desk Planner",
+    "category": "Workspace",
+    "categorySlug": "workspace",
+    "images": [
+      "/products/weekly-desk-planner-1.jpg"
+    ],
+    "description": "An undated weekly planner for the desk or bag. Clear layout, room for notes, no unused months.",
+    "features": [
+      "Undated weekly format",
+      "Notes pages",
+      "Lay-flat binding",
+      "Compact desk size"
+    ],
+    "specifications": {
+      "Format": "Weekly undated",
+      "Size": "A5",
+      "Pages": "Paper",
+      "Color": "Ivory"
+    },
+    "price": 22,
+    "rating": 4.5,
+    "reviews": 87,
+    "stock": 55,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-WS-004"
   },
+  {
+    "id": "p27",
+    "slug": "ceramic-pen-cup",
+    "name": "Ceramic Pen Cup",
+    "category": "Workspace",
+    "categorySlug": "workspace",
+    "images": [
+      "/products/ceramic-pen-cup-1.jpg"
+    ],
+    "description": "A ceramic cup for pens, scissors, and the odds that collect on a desk. Weighted, simple, useful.",
+    "features": [
+      "Ceramic desk cup",
+      "Weighted base",
+      "Holds everyday tools",
+      "Glazed interior"
+    ],
+    "specifications": {
+      "Material": "Ceramic",
+      "Color": "Stone",
+      "Diameter": "3.5 in",
+      "Use": "Desk"
+    },
+    "price": 18,
+    "rating": 4.6,
+    "reviews": 71,
+    "stock": 48,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-WS-005"
+  },
+  {
+    "id": "p28",
+    "slug": "everyday-cotton-tee",
+    "name": "Everyday Cotton Tee",
+    "category": "Apparel",
+    "categorySlug": "apparel",
+    "images": [
+      "/products/everyday-cotton-tee-1.jpg",
+      "/products/everyday-cotton-tee-2.jpg"
+    ],
+    "description": "A midweight cotton tee with a clean crew neck. Cut to wear on its own or under an overshirt.",
+    "features": [
+      "Midweight cotton",
+      "Crew neck",
+      "Regular fit",
+      "Pre-washed hand"
+    ],
+    "specifications": {
+      "Material": "Cotton",
+      "Fit": "Regular",
+      "Color": "Warm white",
+      "Care": "Machine wash"
+    },
+    "price": 28,
+    "rating": 4.6,
+    "reviews": 203,
+    "stock": 70,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-AP-001"
+  },
+  {
+    "id": "p29",
+    "slug": "merino-crew-sweater",
+    "name": "Studio Knit Sweater",
+    "category": "Apparel",
+    "categorySlug": "apparel",
+    "images": [
+      "/products/merino-crew-sweater-1.jpg"
+    ],
+    "description": "A substantial knit crew for cool mornings and indoor evenings. Textured stitches in a range of quiet neutrals.",
+    "features": [
+      "Textured knit crew",
+      "Soft hand feel",
+      "Ribbed cuffs and hem",
+      "Layering weight"
+    ],
+    "specifications": {
+      "Material": "Knit wool blend",
+      "Fit": "Regular",
+      "Color": "Neutral knits",
+      "Care": "Hand wash"
+    },
+    "price": 78,
+    "salePrice": 64,
+    "rating": 4.8,
+    "reviews": 156,
+    "stock": 26,
+    "badge": "Sale",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-AP-002"
+  },
+  {
+    "id": "p30",
+    "slug": "tailored-chino-trouser",
+    "name": "Tailored Chino Trouser",
+    "category": "Apparel",
+    "categorySlug": "apparel",
+    "images": [
+      "/products/tailored-chino-trouser-1.jpg"
+    ],
+    "description": "Straight-leg chinos with a clean drape. Desk to dinner without looking overdressed.",
+    "features": [
+      "Straight-leg chino",
+      "Belt loops",
+      "Front and back pockets",
+      "Easy everyday drape"
+    ],
+    "specifications": {
+      "Material": "Cotton twill",
+      "Fit": "Straight",
+      "Color": "Khaki",
+      "Care": "Machine wash"
+    },
+    "price": 68,
+    "rating": 4.5,
+    "reviews": 119,
+    "stock": 34,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-AP-003"
+  },
+  {
+    "id": "p31",
+    "slug": "utility-overshirt",
+    "name": "Utility Overshirt",
+    "category": "Apparel",
+    "categorySlug": "apparel",
+    "images": [
+      "/products/utility-overshirt-1.jpg"
+    ],
+    "description": "A light overshirt with chest pockets and a relaxed shoulder. The extra layer you reach for most days.",
+    "features": [
+      "Chest utility pockets",
+      "Button front",
+      "Relaxed shoulder",
+      "Light layering weight"
+    ],
+    "specifications": {
+      "Material": "Cotton blend",
+      "Fit": "Relaxed",
+      "Color": "Olive taupe",
+      "Care": "Machine wash"
+    },
+    "price": 72,
+    "rating": 4.7,
+    "reviews": 94,
+    "stock": 22,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-AP-004"
+  },
+  {
+    "id": "p32",
+    "slug": "slim-leather-bifold",
+    "name": "Slim Leather Bifold",
+    "category": "Accessories",
+    "categorySlug": "accessories",
+    "images": [
+      "/products/slim-leather-bifold-1.jpg",
+      "/products/slim-leather-bifold-2.jpg"
+    ],
+    "description": "A slim bifold in smooth leather. Card slots, a bill compartment, and a profile that sits well in a pocket.",
+    "features": [
+      "Slim bifold profile",
+      "Card slots + bill pocket",
+      "Smooth leather",
+      "Everyday carry size"
+    ],
+    "specifications": {
+      "Material": "Leather",
+      "Slots": "8 card + bill",
+      "Color": "Brown",
+      "Style": "Bifold"
+    },
+    "price": 48,
+    "rating": 4.7,
+    "reviews": 211,
+    "stock": 40,
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-AC-001"
+  },
+  {
+    "id": "p33",
+    "slug": "polarized-everyday-sun",
+    "name": "Polarized Everyday Suns",
+    "category": "Accessories",
+    "categorySlug": "accessories",
+    "images": [
+      "/products/polarized-everyday-sun-1.jpg",
+      "/products/polarized-everyday-sun-2.jpg"
+    ],
+    "description": "A classic frame with polarized lenses for driving, walking, and bright afternoons. Includes a protective case.",
+    "features": [
+      "Polarized lenses",
+      "UV protection",
+      "Lightweight frame",
+      "Hard case included"
+    ],
+    "specifications": {
+      "Lens": "Polarized",
+      "Frame": "Metal",
+      "Color": "Tortoise / gold",
+      "Includes": "Case"
+    },
+    "price": 36,
+    "salePrice": 29,
+    "rating": 4.5,
+    "reviews": 128,
+    "stock": 55,
+    "badge": "Sale",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-AC-002"
+  },
+  {
+    "id": "p34",
+    "slug": "burnished-leather-belt",
+    "name": "Burnished Leather Belt",
+    "category": "Accessories",
+    "categorySlug": "accessories",
+    "images": [
+      "/products/burnished-leather-belt-1.jpg"
+    ],
+    "description": "A leather belt with a burnished finish and a simple buckle. Cut for trousers, not a costume.",
+    "features": [
+      "Full-grain look leather",
+      "Simple metal buckle",
+      "Adjustable holes",
+      "Dress or casual"
+    ],
+    "specifications": {
+      "Material": "Leather",
+      "Width": "1.25 in",
+      "Color": "Cognac",
+      "Buckle": "Brushed metal"
+    },
+    "price": 42,
+    "rating": 4.6,
+    "reviews": 88,
+    "stock": 36,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-AC-003"
+  },
+  {
+    "id": "p35",
+    "slug": "merino-wool-scarf",
+    "name": "Merino Wool Scarf",
+    "category": "Accessories",
+    "categorySlug": "accessories",
+    "images": [
+      "/products/merino-wool-scarf-1.jpg"
+    ],
+    "description": "A lightweight wool scarf for cool evenings and travel days. Soft, breathable, and long enough to wrap once.",
+    "features": [
+      "Lightweight wool",
+      "Fringe finish",
+      "Year-round layering",
+      "Packs flat"
+    ],
+    "specifications": {
+      "Material": "Wool blend",
+      "Size": "70 × 12 in",
+      "Color": "Camel",
+      "Care": "Hand wash"
+    },
+    "price": 38,
+    "rating": 4.7,
+    "reviews": 79,
+    "stock": 28,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-AC-004"
+  },
+  {
+    "id": "p36",
+    "slug": "field-wristwatch",
+    "name": "Field Wristwatch",
+    "category": "Accessories",
+    "categorySlug": "accessories",
+    "images": [
+      "/products/field-wristwatch-1.jpg",
+      "/products/field-wristwatch-2.jpg"
+    ],
+    "description": "A clean field watch with a leather strap and an easy-to-read dial. Practical, not flashy.",
+    "features": [
+      "Analog field dial",
+      "Leather strap",
+      "Readable numerals",
+      "Everyday wear"
+    ],
+    "specifications": {
+      "Case": "40 mm",
+      "Strap": "Leather",
+      "Style": "Field",
+      "Color": "Tan / cream"
+    },
+    "price": 96,
+    "rating": 4.6,
+    "reviews": 67,
+    "stock": 18,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-AC-005"
+  },
+  {
+    "id": "p37",
+    "slug": "hotel-cotton-bath-towels",
+    "name": "Hotel Cotton Bath Towels",
+    "category": "Personal Essentials",
+    "categorySlug": "personal-essentials",
+    "images": [
+      "/products/hotel-cotton-bath-towels-1.jpg"
+    ],
+    "description": "A cotton bath towel set with a dense, absorbent pile. Neutral color that belongs in a calm bathroom.",
+    "features": [
+      "Cotton terry pile",
+      "Bath + hand towels",
+      "Quick-drying weave",
+      "Machine washable"
+    ],
+    "specifications": {
+      "Material": "Cotton",
+      "Pieces": "Bath + hand set",
+      "Color": "Warm white",
+      "Weight": "Hotel terry"
+    },
+    "price": 64,
+    "salePrice": 54,
+    "rating": 4.8,
+    "reviews": 248,
+    "stock": 46,
+    "badge": "Sale",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-PE-001"
+  },
+  {
+    "id": "p38",
+    "slug": "botanical-soap-trio",
+    "name": "Botanical Soap Trio",
+    "category": "Personal Essentials",
+    "categorySlug": "personal-essentials",
+    "images": [
+      "/products/botanical-soap-trio-1.jpg"
+    ],
+    "description": "A trio of botanical soap bars for the sink or shower. Clean scent, simple wrapping, easy to gift.",
+    "features": [
+      "Three soap bars",
+      "Botanical scent",
+      "Everyday use",
+      "Gift-ready wrap"
+    ],
+    "specifications": {
+      "Pieces": "3 bars",
+      "Scent": "Botanical",
+      "Use": "Hands / body",
+      "Wrap": "Paper"
+    },
+    "price": 22,
+    "rating": 4.6,
+    "reviews": 93,
+    "stock": 60,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-PE-002"
+  },
+  {
+    "id": "p39",
+    "slug": "travel-grooming-kit",
+    "name": "Travel Grooming Kit",
+    "category": "Personal Essentials",
+    "categorySlug": "personal-essentials",
+    "images": [
+      "/products/travel-grooming-kit-1.jpg"
+    ],
+    "description": "A compact grooming kit for weekends and work trips. The essentials, organized, without extra bulk.",
+    "features": [
+      "Travel grooming set",
+      "Compact case",
+      "Daily essentials",
+      "Fits in a weekender"
+    ],
+    "specifications": {
+      "Includes": "Grooming tools",
+      "Case": "Zip pouch",
+      "Use": "Travel",
+      "Color": "Neutral"
+    },
+    "price": 34,
+    "rating": 4.5,
+    "reviews": 81,
+    "stock": 32,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-PE-003"
+  },
+  {
+    "id": "p40",
+    "slug": "reed-home-diffuser",
+    "name": "Reed Home Diffuser",
+    "category": "Personal Essentials",
+    "categorySlug": "personal-essentials",
+    "images": [
+      "/products/reed-home-diffuser-1.jpg"
+    ],
+    "description": "A reed diffuser with a quiet, lasting scent for entryways, baths, and living rooms. No flame, no fuss.",
+    "features": [
+      "Reed diffuser",
+      "Lasting home scent",
+      "Decorative vessel",
+      "Flame-free"
+    ],
+    "specifications": {
+      "Volume": "4 oz",
+      "Includes": "Reeds + vessel",
+      "Scent": "Warm woods",
+      "Use": "Indoor"
+    },
+    "price": 32,
+    "rating": 4.6,
+    "reviews": 117,
+    "stock": 40,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-PE-004"
+  },
+  {
+    "id": "p41",
+    "slug": "studio-yoga-mat",
+    "name": "Studio Yoga Mat",
+    "category": "Fitness & Wellness",
+    "categorySlug": "fitness-wellness",
+    "images": [
+      "/products/studio-yoga-mat-1.jpg",
+      "/products/studio-yoga-mat-2.jpg"
+    ],
+    "description": "A cushioned yoga mat with a reliable grip for home practice. Rolls tight and includes a carry strap.",
+    "features": [
+      "Cushioned surface",
+      "Non-slip texture",
+      "Carry strap included",
+      "Home studio use"
+    ],
+    "specifications": {
+      "Thickness": "6 mm",
+      "Size": "72 × 24 in",
+      "Material": "TPE",
+      "Color": "Warm clay"
+    },
+    "price": 38,
+    "rating": 4.7,
+    "reviews": 274,
+    "stock": 50,
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-FW-001"
+  },
+  {
+    "id": "p42",
+    "slug": "recovery-foam-roller",
+    "name": "Recovery Foam Roller",
+    "category": "Fitness & Wellness",
+    "categorySlug": "fitness-wellness",
+    "images": [
+      "/products/recovery-foam-roller-1.jpg"
+    ],
+    "description": "A firm foam roller for after-walk tightness and desk-day shoulders. Simple, dense, and built to last.",
+    "features": [
+      "High-density foam",
+      "Full-length roll",
+      "Smooth surface",
+      "Home recovery use"
+    ],
+    "specifications": {
+      "Length": "18 in",
+      "Diameter": "6 in",
+      "Material": "EVA foam",
+      "Color": "Charcoal"
+    },
+    "price": 24,
+    "rating": 4.6,
+    "reviews": 166,
+    "stock": 44,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-FW-002"
+  },
+  {
+    "id": "p43",
+    "slug": "cork-yoga-block",
+    "name": "Cork Yoga Block",
+    "category": "Fitness & Wellness",
+    "categorySlug": "fitness-wellness",
+    "images": [
+      "/products/cork-yoga-block-1.jpg"
+    ],
+    "description": "A cork yoga block for supported stretches and stable alignment. Natural feel, solid weight.",
+    "features": [
+      "Natural cork",
+      "Beveled edges",
+      "Supportive density",
+      "Studio or home"
+    ],
+    "specifications": {
+      "Material": "Cork",
+      "Size": "9 × 6 × 4 in",
+      "Color": "Natural cork",
+      "Use": "Yoga"
+    },
+    "price": 18,
+    "rating": 4.7,
+    "reviews": 72,
+    "stock": 38,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-FW-003"
+  },
+  {
+    "id": "p44",
+    "slug": "insulated-sport-bottle",
+    "name": "Insulated Sport Bottle",
+    "category": "Fitness & Wellness",
+    "categorySlug": "fitness-wellness",
+    "images": [
+      "/products/insulated-sport-bottle-1.jpg"
+    ],
+    "description": "A double-wall bottle that keeps water cold through a walk, a class, or an afternoon outside.",
+    "features": [
+      "Double-wall insulation",
+      "Leak-resistant lid",
+      "Everyday carry size",
+      "Fits most cup holders"
+    ],
+    "specifications": {
+      "Capacity": "24 oz",
+      "Material": "Stainless steel",
+      "Color": "Brushed metal",
+      "Lid": "Sport lid"
+    },
+    "price": 28,
+    "rating": 4.6,
+    "reviews": 141,
+    "stock": 52,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-FW-004"
+  },
+  {
+    "id": "p45",
+    "slug": "porch-bluetooth-speaker",
+    "name": "Porch Bluetooth Speaker",
+    "category": "Tech & Everyday Gadgets",
+    "categorySlug": "tech-gadgets",
+    "images": [
+      "/products/porch-bluetooth-speaker-1.jpg",
+      "/products/porch-bluetooth-speaker-2.jpg"
+    ],
+    "description": "A compact speaker with warm, room-filling sound for the kitchen, porch, or desk. Simple pairing, all-day battery.",
+    "features": [
+      "Wireless Bluetooth",
+      "Portable size",
+      "Built-in microphone",
+      "Indoor and porch use"
+    ],
+    "specifications": {
+      "Connectivity": "Bluetooth",
+      "Battery": "Up to 12 hrs",
+      "Color": "Graphite",
+      "Use": "Portable"
+    },
+    "price": 54,
+    "salePrice": 44,
+    "rating": 4.7,
+    "reviews": 193,
+    "stock": 30,
+    "badge": "Sale",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-TG-001"
+  },
+  {
+    "id": "p46",
+    "slug": "bedside-alarm-clock",
+    "name": "Bedside Alarm Clock",
+    "category": "Tech & Everyday Gadgets",
+    "categorySlug": "tech-gadgets",
+    "images": [
+      "/products/bedside-alarm-clock-1.jpg"
+    ],
+    "description": "A readable bedside clock with a dimmable display. Quiet, simple, and easy to live with at night.",
+    "features": [
+      "Dimmable display",
+      "Alarm with snooze",
+      "Bedside footprint",
+      "Easy-read numerals"
+    ],
+    "specifications": {
+      "Display": "LED",
+      "Power": "Plug-in",
+      "Color": "White",
+      "Use": "Bedroom"
+    },
+    "price": 32,
+    "rating": 4.5,
+    "reviews": 108,
+    "stock": 36,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-TG-002"
+  },
+  {
+    "id": "p47",
+    "slug": "quiet-e-reader",
+    "name": "Quiet E-Reader",
+    "category": "Tech & Everyday Gadgets",
+    "categorySlug": "tech-gadgets",
+    "images": [
+      "/products/quiet-e-reader-1.jpg"
+    ],
+    "description": "A glare-free e-reader for evenings on the porch or travel days. Light in the hand, easy on the eyes.",
+    "features": [
+      "E-ink display",
+      "Adjustable front light",
+      "Weeks of battery",
+      "Holds a full library"
+    ],
+    "specifications": {
+      "Display": "E-ink",
+      "Storage": "8 GB",
+      "Color": "Graphite",
+      "Use": "Reading"
+    },
+    "price": 119,
+    "rating": 4.8,
+    "reviews": 86,
+    "stock": 20,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-TG-003"
+  },
+  {
+    "id": "p48",
+    "slug": "ceramic-table-lamp",
+    "name": "Ceramic Table Lamp",
+    "category": "Lighting",
+    "categorySlug": "lighting",
+    "images": [
+      "/products/ceramic-table-lamp-1.jpg",
+      "/products/ceramic-table-lamp-2.jpg"
+    ],
+    "description": "A ceramic table lamp with a fabric shade. Warm light for a side table, desk, or guest room.",
+    "features": [
+      "Ceramic base",
+      "Fabric drum shade",
+      "Warm ambient light",
+      "Inline switch"
+    ],
+    "specifications": {
+      "Height": "18 in",
+      "Base": "Ceramic",
+      "Shade": "Linen-look fabric",
+      "Bulb": "E26, not included"
+    },
+    "price": 79,
+    "rating": 4.7,
+    "reviews": 124,
+    "stock": 18,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-LT-001"
+  },
+  {
+    "id": "p49",
+    "slug": "arc-floor-lamp",
+    "name": "Arc Floor Lamp",
+    "category": "Lighting",
+    "categorySlug": "lighting",
+    "images": [
+      "/products/arc-floor-lamp-1.jpg"
+    ],
+    "description": "A standing floor lamp that arcs over a reading chair or sofa. Quiet silhouette, practical light.",
+    "features": [
+      "Standing floor lamp",
+      "Adjustable shade",
+      "Weighted base",
+      "Living room scale"
+    ],
+    "specifications": {
+      "Height": "60 in",
+      "Finish": "Warm metal",
+      "Shade": "Fabric",
+      "Use": "Floor"
+    },
+    "price": 149,
+    "salePrice": 129,
+    "rating": 4.6,
+    "reviews": 69,
+    "stock": 10,
+    "badge": "Sale",
+    "featured": true,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-LT-002"
+  },
+  {
+    "id": "p50",
+    "slug": "stoneware-floor-vase",
+    "name": "Stoneware Floor Vase",
+    "category": "Decor",
+    "categorySlug": "decor",
+    "images": [
+      "/products/stoneware-floor-vase-1.jpg",
+      "/products/stoneware-floor-vase-2.jpg"
+    ],
+    "description": "A ceramic vase with a sculptural profile. Works with branches, dried stems, or empty as a quiet object.",
+    "features": [
+      "Ceramic vase",
+      "Sculptural form",
+      "Indoor use",
+      "Stable weighted base"
+    ],
+    "specifications": {
+      "Material": "Ceramic",
+      "Height": "12 in",
+      "Color": "Stone glaze",
+      "Use": "Table or shelf"
+    },
+    "price": 46,
+    "rating": 4.7,
+    "reviews": 101,
+    "stock": 24,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-DC-001"
+  },
+  {
+    "id": "p51",
+    "slug": "gallery-art-print",
+    "name": "Gallery Art Print",
+    "category": "Decor",
+    "categorySlug": "decor",
+    "images": [
+      "/products/gallery-art-print-1.jpg"
+    ],
+    "description": "An unframed print after an early-century illustration: a figure with a scroll, framed in a circular border. Quiet enough for a hallway or study.",
+    "features": [
+      "Archival paper print",
+      "Unframed",
+      "Circular editorial composition",
+      "Standard frame sizes"
+    ],
+    "specifications": {
+      "Size": "18 × 24 in",
+      "Medium": "Paper print",
+      "Frame": "Not included",
+      "Color": "Sepia / ink"
+    },
+    "price": 42,
+    "rating": 4.5,
+    "reviews": 77,
+    "stock": 30,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-DC-002"
+  },
+  {
+    "id": "p52",
+    "slug": "round-wall-mirror",
+    "name": "Round Wall Mirror",
+    "category": "Decor",
+    "categorySlug": "decor",
+    "images": [
+      "/products/round-wall-mirror-1.jpg"
+    ],
+    "description": "A round wall mirror that brightens an entry or bath. Clean metal rim, easy to hang.",
+    "features": [
+      "Round wall mirror",
+      "Slim metal rim",
+      "Hanging hardware",
+      "Entry or bath scale"
+    ],
+    "specifications": {
+      "Diameter": "24 in",
+      "Frame": "Metal",
+      "Color": "Warm brass tone",
+      "Mount": "Wall"
+    },
+    "price": 89,
+    "rating": 4.8,
+    "reviews": 92,
+    "stock": 14,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-DC-003"
+  },
+  {
+    "id": "p53",
+    "slug": "ceramic-planter",
+    "name": "Ceramic Planter",
+    "category": "Decor",
+    "categorySlug": "decor",
+    "images": [
+      "/products/ceramic-planter-1.jpg",
+      "/products/ceramic-planter-2.jpg"
+    ],
+    "description": "A ceramic planter for herbs, trailing plants, or a single statement stem. Drainage-ready and handsome empty.",
+    "features": [
+      "Ceramic planter",
+      "Indoor plant use",
+      "Glazed finish",
+      "Pairs with saucer"
+    ],
+    "specifications": {
+      "Material": "Ceramic",
+      "Diameter": "6 in",
+      "Color": "Warm white",
+      "Use": "Indoor plants"
+    },
+    "price": 26,
+    "rating": 4.6,
+    "reviews": 115,
+    "stock": 42,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-DC-004"
+  },
+  {
+    "id": "p54",
+    "slug": "seagrass-storage-basket",
+    "name": "Seagrass Storage Basket",
+    "category": "Organization",
+    "categorySlug": "organization",
+    "images": [
+      "/products/seagrass-storage-basket-1.jpg",
+      "/products/seagrass-storage-basket-2.jpg"
+    ],
+    "description": "A woven storage basket for throws, towels, or entry clutter. Natural texture, practical size.",
+    "features": [
+      "Woven seagrass",
+      "Open storage",
+      "Handles for carrying",
+      "Living room or bath"
+    ],
+    "specifications": {
+      "Material": "Seagrass",
+      "Size": "Medium",
+      "Color": "Natural",
+      "Use": "Storage"
+    },
+    "price": 36,
+    "rating": 4.7,
+    "reviews": 148,
+    "stock": 34,
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-OG-001"
+  },
+  {
+    "id": "p55",
+    "slug": "canvas-storage-box",
+    "name": "Canvas Storage Box",
+    "category": "Organization",
+    "categorySlug": "organization",
+    "images": [
+      "/products/canvas-storage-box-1.jpg"
+    ],
+    "description": "A lidded storage box for shelves, closets, and under-bench space. Keeps the visual noise down.",
+    "features": [
+      "Lidded box",
+      "Shelf-friendly size",
+      "Canvas exterior",
+      "Collapsible when empty"
+    ],
+    "specifications": {
+      "Material": "Canvas / board",
+      "Size": "13 × 13 × 10 in",
+      "Color": "Warm gray",
+      "Use": "Closet / shelf"
+    },
+    "price": 28,
+    "rating": 4.5,
+    "reviews": 83,
+    "stock": 40,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-OG-002"
+  },
+  {
+    "id": "p56",
+    "slug": "entryway-coat-hooks",
+    "name": "Entryway Coat Hooks",
+    "category": "Organization",
+    "categorySlug": "organization",
+    "images": [
+      "/products/entryway-coat-hooks-1.jpg"
+    ],
+    "description": "A row of wall hooks for coats, bags, and keys. Solid, simple hardware for the door you use most.",
+    "features": [
+      "Wall-mounted hooks",
+      "Multiple hanging points",
+      "Indoor use",
+      "Hardware included"
+    ],
+    "specifications": {
+      "Material": "Metal / wood",
+      "Hooks": "Multi-hook rail",
+      "Color": "Warm metal",
+      "Mount": "Wall"
+    },
+    "price": 32,
+    "rating": 4.6,
+    "reviews": 96,
+    "stock": 28,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-OG-003"
+  },
+  {
+    "id": "p57",
+    "slug": "hostess-gift-box",
+    "name": "Hostess Gift Box",
+    "category": "Gifts",
+    "categorySlug": "gifts",
+    "images": [
+      "/products/hostess-gift-box-1.jpg",
+      "/products/hostess-gift-box-2.jpg"
+    ],
+    "description": "A ready-to-give gift box with a refined wrap. Thoughtful for dinners, housewarmings, and thank-yous.",
+    "features": [
+      "Gift-ready presentation",
+      "Curated contents",
+      "Ribbon wrap",
+      "Easy to send"
+    ],
+    "specifications": {
+      "Style": "Gift box",
+      "Occasion": "Host / thank you",
+      "Wrap": "Included",
+      "Color": "Warm neutrals"
+    },
+    "price": 42,
+    "rating": 4.7,
+    "reviews": 74,
+    "stock": 20,
+    "featured": true,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-GF-001"
+  },
+  {
+    "id": "p58",
+    "slug": "beeswax-scented-candle",
+    "name": "Beeswax Scented Candle",
+    "category": "Gifts",
+    "categorySlug": "gifts",
+    "images": [
+      "/products/beeswax-scented-candle-1.jpg",
+      "/products/beeswax-scented-candle-2.jpg"
+    ],
+    "description": "A scented candle in a simple vessel. Warm, understated fragrance for evening rooms.",
+    "features": [
+      "Scented candle",
+      "Cotton wick",
+      "Reusable vessel",
+      "Even burn"
+    ],
+    "specifications": {
+      "Burn": "Approx. 40 hrs",
+      "Vessel": "Glass",
+      "Scent": "Warm amber",
+      "Use": "Indoor"
+    },
+    "price": 26,
+    "rating": 4.8,
+    "reviews": 189,
+    "stock": 48,
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "sku": "DNA-GF-002"
+  },
+  {
+    "id": "p59",
+    "slug": "afternoon-tea-set",
+    "name": "Afternoon Tea Gift Set",
+    "category": "Gifts",
+    "categorySlug": "gifts",
+    "images": [
+      "/products/afternoon-tea-set-1.jpg"
+    ],
+    "description": "A loose-leaf herbal tea gift for slow afternoons. Chamomile-style blossoms, ready to steep and share.",
+    "features": [
+      "Loose-leaf herbal tea",
+      "Ready to gift",
+      "Gentle everyday brew",
+      "Glass jar presentation"
+    ],
+    "specifications": {
+      "Contents": "Tea gift set",
+      "Type": "Loose-leaf",
+      "Occasion": "Gift",
+      "Use": "Brewing"
+    },
+    "price": 34,
+    "rating": 4.6,
+    "reviews": 68,
+    "stock": 26,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "sku": "DNA-GF-003"
+  },
+  {
+    "id": "p60",
+    "slug": "woven-entry-doormat",
+    "name": "Woven Entry Doormat",
+    "category": "Everyday Utility",
+    "categorySlug": "everyday-utility",
+    "images": [
+      "/products/woven-entry-doormat-1.jpg"
+    ],
+    "description": "A woven doormat that catches grit at the door. Low profile, natural look, easy to shake out.",
+    "features": [
+      "Woven outdoor mat",
+      "Low-profile weave",
+      "Indoor / covered entry",
+      "Shake or vacuum clean"
+    ],
+    "specifications": {
+      "Size": "18 × 30 in",
+      "Material": "Coir / fiber",
+      "Color": "Natural",
+      "Use": "Entry"
+    },
+    "price": 24,
+    "rating": 4.5,
+    "reviews": 132,
+    "stock": 40,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-UT-001"
+  },
+  {
+    "id": "p61",
+    "slug": "compact-rain-umbrella",
+    "name": "City Rain Umbrella",
+    "category": "Everyday Utility",
+    "categorySlug": "everyday-utility",
+    "images": [
+      "/products/compact-rain-umbrella-1.jpg"
+    ],
+    "description": "A full-size umbrella with a coral canopy for wet city evenings. Reliable coverage without extra fuss.",
+    "features": [
+      "Full-size canopy",
+      "Wind-aware frame",
+      "Comfort grip",
+      "Everyday rain use"
+    ],
+    "specifications": {
+      "Size": "Full size",
+      "Canopy": "42 in",
+      "Color": "Coral",
+      "Carry": "Handle"
+    },
+    "price": 22,
+    "rating": 4.4,
+    "reviews": 99,
+    "stock": 50,
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-UT-002"
+  },
+  {
+    "id": "p62",
+    "slug": "insulated-travel-tumbler",
+    "name": "Insulated Travel Tumbler",
+    "category": "Everyday Utility",
+    "categorySlug": "everyday-utility",
+    "images": [
+      "/products/insulated-travel-tumbler-1.jpg"
+    ],
+    "description": "A travel tumbler that keeps coffee hot and water cold. Fits a cup holder and a morning commute.",
+    "features": [
+      "Double-wall insulation",
+      "Slide lid",
+      "Cup-holder friendly",
+      "Everyday commute size"
+    ],
+    "specifications": {
+      "Capacity": "16 oz",
+      "Material": "Stainless steel",
+      "Color": "Matte stone",
+      "Lid": "Slide lid"
+    },
+    "price": 28,
+    "salePrice": 22,
+    "rating": 4.7,
+    "reviews": 176,
+    "stock": 58,
+    "badge": "Sale",
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "sku": "DNA-UT-003"
+  }
 ];
 
 export function getProductBySlug(slug: string): Product | undefined {
@@ -494,7 +2008,9 @@ export function searchProducts(query: string): Product[] {
     (p) =>
       p.name.toLowerCase().includes(q) ||
       p.category.toLowerCase().includes(q) ||
-      p.description.toLowerCase().includes(q)
+      p.description.toLowerCase().includes(q) ||
+      p.sku.toLowerCase().includes(q) ||
+      p.features.some((f) => f.toLowerCase().includes(q))
   );
 }
 

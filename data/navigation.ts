@@ -2,10 +2,9 @@ import { NavLink } from "@/types";
 import { categories } from "./categories";
 
 export const navigationLinks: NavLink[] = [
-  { label: "Home", href: "/" },
   { label: "Shop", href: "/shop" },
   {
-    label: "Categories",
+    label: "Collections",
     href: "/categories",
     children: categories.map((c) => ({
       label: c.name,
@@ -19,10 +18,19 @@ export const navigationLinks: NavLink[] = [
 ];
 
 export const footerLinks = {
+  shop: [
+    { label: "All Products", href: "/shop" },
+    { label: "New Arrivals", href: "/new-arrivals" },
+    { label: "Best Sellers", href: "/best-sellers" },
+    { label: "On Sale", href: "/shop?sale=true" },
+  ],
+  collections: categories.slice(0, 8).map((c) => ({
+    label: c.name,
+    href: `/categories/${c.slug}`,
+  })),
   company: [
-    { label: "About Us", href: "/about" },
-    { label: "Contact Us", href: "/contact" },
-    { label: "Careers", href: "/contact" },
+    { label: "About", href: "/about" },
+    { label: "Contact", href: "/contact" },
     { label: "FAQs", href: "/faq" },
   ],
   customerCare: [
