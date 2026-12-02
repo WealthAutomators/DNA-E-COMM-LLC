@@ -36,7 +36,7 @@ export default function AboutPage() {
               can feel in ordinary hours.
             </p>
             <p className="mt-4">
-              We ship from {company.address.city}, {company.address.state}. Questions are welcome at{" "}
+              Questions are welcome at{" "}
               <a href={`mailto:${company.email}`} className="text-accent underline-offset-4 hover:underline">
                 {company.email}
               </a>

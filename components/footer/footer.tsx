@@ -20,9 +20,7 @@ export function Footer() {
             />
             <p className="max-w-sm text-sm leading-relaxed text-primary-foreground/70">{company.description}</p>
             <p className="mt-6 text-sm leading-relaxed text-primary-foreground/70">
-              {company.address.street}
               <br />
-              {company.address.city}, {company.address.state} {company.address.zip}
               <br />
               <a href={`mailto:${company.email}`} className="mt-2 inline-block transition-colors hover:text-accent">
                 {company.email}
