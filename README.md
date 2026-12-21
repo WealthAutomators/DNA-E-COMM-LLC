@@ -7,7 +7,6 @@ The visual identity is warm, refined, and practical — contemporary Southern mo
 ## Company
 
 - **DNA E-COMM LLC**
-- 109 POCOLA WAY, LOUDON, TN 37774
 - waecomm8@gmail.com
 
 ## Tech Stack
